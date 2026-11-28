@@ -128,10 +128,6 @@
     -fx-text-fill: -cor-estrela;
 }
 
-.campo-nome {
-    -fx-font-size: 16px;
-}
-
 /* ---- Tela de instruções ---- */
 .scroll-instrucoes {
     -fx-background-color: transparent;
@@ -167,4 +163,130 @@
     -cor-desabilitado: #4a5560;
     -cor-haste: #c9d1d9;
     -cor-base: #8b949e;
+}
+
+.titulo-tela {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-texto;
+}
+
+.campo-nome {
+    -fx-font-size: 16px;
+    -fx-background-color: #2a3a4d;
+    -fx-text-fill: -cor-texto;
+    -fx-prompt-text-fill: -cor-texto-suave;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+
+/* ---- Pílulas de nível ---- */
+.pilula {
+    -fx-font-size: 15px;
+    -fx-background-color: #2f3b4a;
+    -fx-text-fill: -cor-texto-suave;
+    -fx-background-radius: 20;
+    -fx-padding: 7 18 7 18;
+    -fx-cursor: hand;
+}
+
+.pilula:hover {
+    -fx-background-color: #3d4b5d;
+    -fx-text-fill: white;
+}
+
+.pilula:selected {
+    -fx-background-color: -cor-destaque;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ---- Tabela do ranking ---- */
+.tabela-ranking {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: #243447;
+    -fx-control-inner-background-alt: #2a3b50;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.tabela-ranking .column-header-background {
+    -fx-background-color: #34475c;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.tabela-ranking .column-header-background .filler {
+    -fx-background-color: #34475c;
+}
+
+.tabela-ranking .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 34;
+}
+
+.tabela-ranking .column-header .label {
+    -fx-text-fill: -cor-texto-suave;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.tabela-ranking .table-row-cell {
+    -fx-cell-size: 30;
+    -fx-border-color: transparent;
+}
+
+/* Linhas vazias (sobra de altura) somem, deixando só o fundo */
+.tabela-ranking .table-row-cell:empty {
+    -fx-background-color: transparent;
+}
+
+.tabela-ranking .table-row-cell:filled:selected {
+    -fx-background-color: rgba(61, 139, 253, 0.30);
+}
+
+.tabela-ranking .table-cell {
+    -fx-text-fill: -cor-texto;
+    -fx-font-size: 15px;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0 12 0 12;
+}
+
+.tabela-ranking .table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: -cor-texto;
+}
+
+.tabela-ranking .table-column.coluna-centro {
+    -fx-alignment: CENTER;
+}
+
+.mensagem-vazia {
+    -fx-font-size: 16px;
+    -fx-text-fill: -cor-texto-suave;
+}
+
+/* ---- Selo de posição (pódio) ---- */
+.selo-posicao {
+    -fx-min-width: 28;
+    -fx-min-height: 28;
+    -fx-alignment: CENTER;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-texto;
+}
+
+.podio-1 {
+    -fx-background-color: #f7c548;
+    -fx-background-radius: 14;
+    -fx-text-fill: #3a2a00;
+}
+
+.podio-2 {
+    -fx-background-color: #c0c7d1;
+    -fx-background-radius: 14;
+    -fx-text-fill: #232a33;
+}
+
+.podio-3 {
+    -fx-background-color: #cd7f32;
+    -fx-background-radius: 14;
+    -fx-text-fill: #2e1800;
 }
