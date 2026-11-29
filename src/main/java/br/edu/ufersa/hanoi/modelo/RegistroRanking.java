@@ -35,6 +35,7 @@ public class RegistroRanking {
         long totalSegundos = tempoMs / 1000;
         long minutos = totalSegundos / 60;
         long segundos = totalSegundos % 60;
-        return String.format("%02d:%02d", minutos, segundos);
+        long centesimos = (tempoMs % 1000) / 10;
+        return String.format("%02d:%02d:%02d", minutos, segundos, centesimos);
     }
 }
